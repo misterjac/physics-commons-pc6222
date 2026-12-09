@@ -1,0 +1,3 @@
+Full distinguishable path spaces, N=2..7: tail and both signed quadrature bounds passed.
+160 independently generated product states with up to six photons passed the direct Fock test.
+12 full partial-transpose spectra agree with the hidden-mode obstruction and bound.

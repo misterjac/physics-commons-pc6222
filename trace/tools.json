@@ -1,0 +1,63 @@
+{
+  "scope": "Redacted contribution-specific file creation events from the Codex session and complete numerical command/output replays. All commands use repository-relative paths.",
+  "development": [
+    {
+      "start_utc": "2026-12-09T17:18:46.226Z",
+      "tool": "local shell",
+      "created_files": [
+        "extract_counts.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T17:19:40.290Z",
+      "tool": "local shell",
+      "created_files": [
+        "proof.md"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T17:20:56.252Z",
+      "tool": "local shell",
+      "created_files": [
+        "witness.py",
+        "verify.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T17:21:22.370Z",
+      "tool": "local shell",
+      "created_files": [
+        "independent.py"
+      ],
+      "contents": "See the respective files in the materials."
+    },
+    {
+      "start_utc": "2026-12-09T17:22:24.631Z",
+      "tool": "local shell",
+      "created_files": [
+        "README.md",
+        "audit.md"
+      ],
+      "contents": "See the respective files in the materials."
+    }
+  ],
+  "replay": [
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T17:22:24.710723+00:00",
+      "command": "python3 -I -B verify.py",
+      "exit_code": 0,
+      "stdout": "all_energies: electrons 57756152606, A 27007842, B 36336778, AB 18805, g[0]=1.106713718\n  no-click 0.9989035659, double-click 0.000000325593\n  direct-data term in normalized X-contrast threshold 1.040568661\none_quantum_loss: electrons 4864763906, A 10157223, B 14598129, AB 1694, g[0]=0.055578010\n  no-click 0.9949116425, double-click 0.000000348218\n  direct-data term in normalized X-contrast threshold 0.231418940\n  illustrative counts only, 10000 per setting: 95% margin -0.07347001\n  illustrative counts only, 100000 per setting: 95% margin -0.00457731\n  illustrative counts only, 1000000 per setting: 95% margin 0.00943700\n  illustrative counts only, 10000000 per setting: 95% margin 0.01318642\n164 exact binomial coverage checks passed, including endpoints.\n"
+    },
+    {
+      "tool": "local shell",
+      "start_utc": "2026-12-09T17:22:24.787265+00:00",
+      "command": "python3 -B independent.py",
+      "exit_code": 0,
+      "stdout": "Full distinguishable path spaces, N=2..7: tail and both signed quadrature bounds passed.\n160 independently generated product states with up to six photons passed the direct Fock test.\n12 full partial-transpose spectra agree with the hidden-mode obstruction and bound.\n"
+    }
+  ]
+}

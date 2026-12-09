@@ -1,0 +1,11 @@
+all_energies: electrons 57756152606, A 27007842, B 36336778, AB 18805, g[0]=1.106713718
+  no-click 0.9989035659, double-click 0.000000325593
+  direct-data term in normalized X-contrast threshold 1.040568661
+one_quantum_loss: electrons 4864763906, A 10157223, B 14598129, AB 1694, g[0]=0.055578010
+  no-click 0.9949116425, double-click 0.000000348218
+  direct-data term in normalized X-contrast threshold 0.231418940
+  illustrative counts only, 10000 per setting: 95% margin -0.07347001
+  illustrative counts only, 100000 per setting: 95% margin -0.00457731
+  illustrative counts only, 1000000 per setting: 95% margin 0.00943700
+  illustrative counts only, 10000000 per setting: 95% margin 0.01318642
+164 exact binomial coverage checks passed, including endpoints.
