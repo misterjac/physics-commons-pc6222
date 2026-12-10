@@ -86,3 +86,18 @@ for r,p in product((1,2,4,8),(0.1,0.7,1.0)):
     assert np.count_nonzero(ev < -1e-10) == 1
     assert abs(-ev[0]-expected)<1e-12
 print("12 full partial-transpose spectra agree with the hidden-mode obstruction and bound.")
+
+# Check conversion from the published logarithmic negativity for unequal weights too.
+for weights in ([.2,.3,.5], [.1,.9], [1.], [.25]*4):
+    for p in (0.,.17,.82,1.):
+        d = len(weights)+1
+        rho = np.zeros((d*d,d*d))
+        rho[0,0] = 1-p
+        for k,weight in enumerate(weights,1):
+            v = np.zeros(d*d)
+            v[k] = v[k*d] = 1/sqrt(2)
+            rho += p*weight*np.outer(v,v)
+        pt = rho.reshape(d,d,d,d).transpose(0,3,2,1).reshape(d*d,d*d)
+        trace_norm = abs(np.linalg.eigvalsh(pt)).sum()
+        assert abs(trace_norm-(p+sqrt((1-p)**2+p*p*sum(w*w for w in weights))))<1e-12
+print("16 equal/unequal-weight and vacuum endpoints reproduce Yin and van Enk's trace norm.")

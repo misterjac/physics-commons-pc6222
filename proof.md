@@ -58,6 +58,8 @@ $$
 {\cal N}_r=\tfrac12\big[\sqrt{(1-p)^2+p^2/r}-(1-p)\big].
 $$
 
+Yin and van Enk derived this state family with arbitrary normalized one-photon weights λⱼ and vacuum weight 1−p. Their Eqs. (50)–(52) give purity (1−p)²+p²Σλⱼ² and logarithmic negativity log₂(p+√purity). Converting with N=(2^E_N−1)/2 and substituting λⱼ=1/r gives exactly the ordinary negativity above. We use their equal-weight family as a saturating example for our three-setting click bound and as a demonstration of what the path-only data can determine. [Yin and van Enk, Eqs. (50)–(52)](https://doi.org/10.1103/PhysRevA.77.062333)
+
 Indeed the only possibly negative block couples vacuum to Ω/√r. This family attains the quantitative bound above and its negativity tends to zero as r grows. Even perfect one-photon interference and vanishing coincidences need not provide a strictly positive, mode-independent lower bound on negativity from these data. Equation (1) still certifies its sign.
 
 ## Finite samples

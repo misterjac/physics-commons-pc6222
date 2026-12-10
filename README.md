@@ -2,6 +2,8 @@
 
 Two threshold detectors and a path interferometer at three settings suffice to witness a negative partial transpose of the electron-heralded optical state, even with arbitrary multiphoton components and unresolved internal modes. The same observations cannot generally specify a positive numerical lower bound on negativity unless further mode information is supplied. [Proof, assumptions and sampling](proof.md) · [Physics Commons task](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6222)
 
+The unresolved-mode family and its exact negativity are the equal-weight case of Yin and van Enk’s mixed single-photon result. Here they establish sharpness of the quantitative click inequality and the limitation of a path-only measurement. [Yin and van Enk, Eqs. (50)–(52)](https://doi.org/10.1103/PhysRevA.77.062333)
+
 ## What the archive already measures
 
 Arend et al. recorded a heralded photon field from a waveguide, split it to two detectors and measured its intensity correlations. We re-evaluated both central bars of Fig. 4f from the original MATLAB arrays. The one-quantum-loss filter selects 4,864,763,906 electrons and gives 10,157,223 A singles, 14,598,129 B singles and 1,694 same-herald coincidences. Their normalized correlation is 0.055578. It is 1.106714 without energy selection. [Experimental paper, Eq. 4](https://doi.org/10.1038/s41567-025-03033-1) · [Germaine Arend, Edmond figure data, CC BY 4.0](https://doi.org/10.17617/3.DQ5RQC) · [Extracted counts](figure4_counts.json)
